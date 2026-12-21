@@ -94,6 +94,13 @@ The free starter is one lightweight café page. The full kit is a **4-in-1 one-p
 
 ---
 
+## More free starters
+
+- **Beauty shop starter** — nail, lash & beauty studio one-pager with a service price list, booking form and map placeholder: [github.com/big140730/beauty-shop-onepage-starter](https://github.com/big140730/beauty-shop-onepage-starter) · [live demo](https://big140730.github.io/beauty-shop-onepage-starter/)
+- **Café & bakery starter (this repo)** — [github.com/big140730/local-shop-onepage-html-starter](https://github.com/big140730/local-shop-onepage-html-starter) · [live demo](https://big140730.github.io/local-shop-onepage-html-starter/)
+
+---
+
 ## Topics
 
 `html-template` · `one-page-website` · `landing-page` · `small-business` · `mobile-invitation` · `cafe-website` · `responsive-template` · `static-site` · `github-pages` · `vanilla-js`
@@ -112,4 +119,4 @@ Fonts are loaded from Google Fonts under the SIL Open Font License 1.1 (Fraunces
 
 ---
 
-Made by [Hanjang Studio](https://bigdreamer52.gumroad.com/) · [Get the full 4-in-1 kit — $19](https://bigdreamer52.gumroad.com/l/local-shop-invite-html-kit)
+Made by [Hanjang Studio](https://bigdreamer52.gumroad.com/) · [Get the full 4-in-1 kit — $19](https://bigdreamer52.gumroad.com/l/local-shop-invite-html-kit) · [Beauty shop free starter](https://github.com/big140730/beauty-shop-onepage-starter)
