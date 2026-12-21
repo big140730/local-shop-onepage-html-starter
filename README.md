@@ -97,6 +97,7 @@ The free starter is one lightweight café page. The full kit is a **4-in-1 one-p
 ## More free starters
 
 - **Beauty shop starter** — nail, lash & beauty studio one-pager with a service price list, booking form and map placeholder: [github.com/big140730/beauty-shop-onepage-starter](https://github.com/big140730/beauty-shop-onepage-starter) · [live demo](https://big140730.github.io/beauty-shop-onepage-starter/)
+- **Fitness studio starter** — pilates & strength studio one-pager with a weekly timetable, membership pricing and free trial form: [github.com/big140730/fitness-studio-onepage-starter](https://github.com/big140730/fitness-studio-onepage-starter) · [live demo](https://big140730.github.io/fitness-studio-onepage-starter/)
 - **Café & bakery starter (this repo)** — [github.com/big140730/local-shop-onepage-html-starter](https://github.com/big140730/local-shop-onepage-html-starter) · [live demo](https://big140730.github.io/local-shop-onepage-html-starter/)
 
 ---
